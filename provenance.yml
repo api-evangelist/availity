@@ -23,6 +23,12 @@ artifacts:
   capabilities/availity-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   cli/availity-cli.yml:
     method: searched
     evidence: declared in the artifact
@@ -80,6 +86,9 @@ artifacts:
   collections/availity-is-auth-required-api.postman_collection.json:
     method: derived
     evidence: openapi/availity-is-auth-required-api
+  compliance/availity-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   components/availity-components.yml:
     method: searched
     evidence: declared in the artifact
@@ -91,6 +100,9 @@ artifacts:
     evidence: declared in the artifact
   data-model/availity-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/availity-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/availity-problem-types.yml:
     method: searched
@@ -207,6 +219,12 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-02.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   hosts/availity-hosts.yml:
@@ -524,7 +542,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -588,6 +606,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/availity-lifecycle.yml:
@@ -802,6 +823,9 @@ artifacts:
   plans/availity-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
+  privacy/availity-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/availity-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -843,6 +867,9 @@ artifacts:
     evidence: declared in the artifact
   sla/availity-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/availity-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vendors/availity-vendors.yml:
     method: unknown

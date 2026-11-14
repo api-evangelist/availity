@@ -56,7 +56,7 @@ accessModel:
   - rate-limits
   - security
   - sandbox
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/availity.png
 
@@ -367,6 +367,14 @@ common:
 - type: Overlay
   url: overlays/availity-service-reviews-overlay.yaml
   name: API Evangelist enhancements for Availity Service Reviews
+- type: UsageTerms
+  url: terms/availity-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/availity-privacy-policy.yml
+- type: Attestations
+  url: compliance/availity-compliance.yml
+- type: Eligibility
+  url: eligibility/availity-eligibility.yml
 
 apis:
 - aid: availity:availity-hipaa-transactions-api
